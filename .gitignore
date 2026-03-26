@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Compilación de TypeScript
+dist/
+out/
+
+# Variables de entorno (¡MUY IMPORTANTE para JWT!)
+.env
+
+# Logs y archivos temporales
+npm-debug.log*
+yarn-error.log*
+.DS_Store
